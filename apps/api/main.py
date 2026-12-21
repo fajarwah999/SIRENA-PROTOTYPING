@@ -147,10 +147,13 @@ def book_cover_best(biblio_id: str):
     if not f.is_file():
         data = cover_fetch.try_fetch(b)  # unduh otomatis sekali, lalu disimpan untuk berikutnya
         if data:
-            COVERS_DIR.mkdir(parents=True, exist_ok=True)
-            tmp = f.with_suffix(".tmp")
-            tmp.write_bytes(data)
-            tmp.replace(f)
+            try:
+                COVERS_DIR.mkdir(parents=True, exist_ok=True)
+                tmp = f.with_suffix(".tmp")
+                tmp.write_bytes(data)
+                tmp.replace(f)
+            except OSError:
+                return Response(data, media_type="image/jpeg")
     if f.is_file():
         return FileResponse(f, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=86400"})
     return Response(cover_svg(b), media_type="image/svg+xml", headers={"Cache-Control": "public, max-age=3600"})
