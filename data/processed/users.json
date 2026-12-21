@@ -1,0 +1,16 @@
+[
+  {
+    "username": "admin",
+    "name": "Administrator",
+    "role": "admin",
+    "pw": "71ee4dd3697d5e6d898f37915be16f3b$ee9ba4b180d45aa51cc18fdce68ed816bd7726520a360f404371726702ade9ce",
+    "created": 1797454949
+  },
+  {
+    "username": "pengunjung",
+    "name": "Pengunjung Demo",
+    "role": "user",
+    "pw": "23c4d8c2e20a29800269e11cdea8c854$c9bee6d2e137af197a623e7c1ad6b60963e335efc456f94d229ce04645be19f8",
+    "created": 1797454950
+  }
+]

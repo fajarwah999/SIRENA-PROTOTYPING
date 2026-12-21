@@ -1,0 +1,18 @@
+[
+ {
+  "id": "L-0001",
+  "username": "pengunjung",
+  "biblio_id": "B-00101",
+  "title": "Computer Networking: A Top-Down Approach",
+  "duration_value": 3,
+  "unit": "hari",
+  "duration_s": 259200,
+  "status": "dipinjam",
+  "requested_at": 1797455074,
+  "approved_at": 1797455103,
+  "due_at": 1797714303,
+  "returned_at": null,
+  "handled_by": "admin",
+  "note": ""
+ }
+]
