@@ -1,0 +1,26 @@
+[
+  {
+    "id": "FAQ-1",
+    "doc": "Pedoman Layanan v1 (contoh)",
+    "kw": "jam buka tutup operasional layanan",
+    "text": "Senin-Jumat 08.00-20.00 WIB, Sabtu 08.00-14.00 WIB, Minggu dan hari libur tutup."
+  },
+  {
+    "id": "FAQ-2",
+    "doc": "Pedoman Peminjaman v1 (contoh)",
+    "kw": "aturan syarat pinjam peminjaman maksimal berapa lama",
+    "text": "Mahasiswa dapat meminjam maksimal 3 buku selama 7 hari dan dapat diperpanjang 1 kali di meja layanan."
+  },
+  {
+    "id": "FAQ-3",
+    "doc": "Pedoman Sanksi v1 (contoh)",
+    "kw": "denda terlambat keterlambatan hilang sanksi",
+    "text": "Denda keterlambatan Rp1.000 per buku per hari. Buku hilang harus diganti dengan judul yang sama."
+  },
+  {
+    "id": "FAQ-4",
+    "doc": "Pedoman Keanggotaan v1 (contoh)",
+    "kw": "kartu anggota keanggotaan daftar login",
+    "text": "Anggota adalah mahasiswa aktif dengan kartu mahasiswa atau akun login kampus."
+  }
+]

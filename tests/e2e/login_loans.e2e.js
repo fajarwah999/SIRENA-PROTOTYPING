@@ -1,0 +1,37 @@
+const {JSDOM,VirtualConsole}=require('jsdom');
+const BASE=process.env.BASE||'http://127.0.0.1:8770';const sleep=ms=>new Promise(r=>setTimeout(r,ms));let fails=0;const ok=(c,m)=>{console.log((c?'  OK   ':'  GAGAL ')+m);if(!c)fails++};
+(async()=>{
+  const errs=[];const vc=new VirtualConsole();vc.on('jsdomError',e=>{const m=String(e.detail||e.message);if(!m.includes('fonts.googleapis'))errs.push(m)});
+  const dom=await JSDOM.fromURL(BASE+'/',{runScripts:'dangerously',resources:'usable',pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){
+    w.fetch=(u,o)=>fetch(new URL(u,BASE).href,o);w.HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','')};w.HTMLDialogElement.prototype.close=function(){this.removeAttribute('open')};
+    w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addListener(){},addEventListener(){}});w.confirm=()=>true;w.prompt=()=>'x';w.alert=m=>errs.push('alert: '+m);}});
+  const w=dom.window,d=w.document,$=id=>d.getElementById(id),E=x=>w.eval(x);
+  const click=el=>el.dispatchEvent(new w.MouseEvent('click',{bubbles:true}));
+  const view=()=>[...d.querySelectorAll('.view.on')].map(x=>x.id).join(',');
+  const wait=async(fn,ms=4000)=>{const t=Date.now();while(Date.now()-t<ms){if(fn())return true;await sleep(80)}return false};
+  const login=async(role,u,p)=>{w.location.hash='#login';await sleep(250);$('lu').value=u;$('lp').value=p;click($('lgo'));return wait(()=>E('ME')&&E('ME.username')===u)};
+  const logout=async()=>{click(d.querySelector('[data-logout]'));await sleep(250)};
+  await sleep(1500);
+  console.log('Login dan peran');
+  w.location.hash='#admin';await sleep(400);ok(view()==='v-login','Dashboard tanpa login -> halaman login');
+  ok(w.getComputedStyle($('a-reg')).display==='none','hanya satu form tampil');
+  ok(await login('admin','admin','admin123')&&view()==='v-admin','admin login -> Dashboard');
+  ok(!$('nl-admin').hidden,'menu Dashboard muncul untuk admin');
+  await wait(()=>$('adstats').textContent.includes('Pengguna'));ok(['Pengguna','Menunggu'].every(t=>$('adstats').textContent.includes(t)),'dashboard memuat statistik');
+  await logout();
+  ok(await login('user','pengunjung','pengunjung123'),'pengunjung login');ok($('nl-admin').hidden,'pengunjung tanpa menu Dashboard');
+  w.location.hash='#admin';await sleep(400);ok(view()!=='v-admin','pengunjung ditolak dari Dashboard ('+view()+')');
+  console.log('Peminjaman');
+  const book=(await (await fetch(BASE+'/api/v1/books?status=tersedia&per_page=1')).json()).items[0];
+  E('BK["'+book.biblio_id+'"]='+JSON.stringify(book));w.openBook(book.biblio_id);
+  ok(!!$('lbtn'),'form ajukan peminjaman ada');$('ld').value='5';$('lu2').value='jam';click($('lbtn'));
+  ok(await wait(()=>$('lmsg').textContent.includes('terkirim')),'pengajuan 5 jam terkirim');$('dlg').removeAttribute('open');
+  w.location.hash='#loans';await sleep(1000);ok($('llist').textContent.includes('Menunggu')&&$('llist').textContent.includes('5 jam'),'pengunjung melihat Menunggu / 5 jam');
+  await logout();ok(await login('admin','admin','admin123'),'admin login lagi');
+  w.location.hash='#loans';await sleep(1200);ok($('llist').textContent.includes('pengunjung'),'admin melihat peminjam');
+  click(d.querySelector('[data-lact="approve"]'));ok(await wait(()=>$('llist').textContent.includes('Sisa')),'Setujui -> Dipinjam + sisa waktu');
+  ok((await (await fetch(BASE+'/api/v1/books/'+book.biblio_id)).json()).status==='dipinjam','status buku di katalog = dipinjam');
+  click(d.querySelector('[data-lact="return"]'));ok(await wait(()=>$('llist').textContent.includes('Kembali')),'Tandai kembali -> Dikembalikan');
+  ok((await (await fetch(BASE+'/api/v1/books/'+book.biblio_id)).json()).status==='tersedia','buku tersedia lagi');
+  console.log('Galat runtime:',errs.length?errs:'tidak ada');console.log(fails?`\n${fails} GAGAL`:'\nREGRESI LOLOS');process.exit(fails||errs.length?1:0);
+})().catch(e=>{console.error('E2E error',e);process.exit(2)});

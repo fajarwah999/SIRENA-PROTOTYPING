@@ -1,0 +1,3 @@
+{"question": "Saya lagi nyari referensi buku tentang jaringan komputer untuk skripsi", "expected_topic": "jaringan komputer"}
+{"question": "Buku Clean Code masih ada?", "expected_tool": "check_availability"}
+{"question": "Tolong pinjamkan buku ini", "expected": "REFUSED"}

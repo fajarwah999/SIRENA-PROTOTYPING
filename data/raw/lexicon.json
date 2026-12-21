@@ -1,0 +1,459 @@
+{
+ "stop": [
+  "ada",
+  "adakah",
+  "aku",
+  "apa",
+  "apakah",
+  "atau",
+  "bagus",
+  "bahan",
+  "belajar",
+  "bisa",
+  "buku",
+  "cari",
+  "carikan",
+  "dan",
+  "deh",
+  "dengan",
+  "di",
+  "dong",
+  "ingin",
+  "ini",
+  "itu",
+  "judul",
+  "kah",
+  "kak",
+  "kami",
+  "kasih",
+  "ke",
+  "lagi",
+  "lihat",
+  "masih",
+  "mau",
+  "menarik",
+  "min",
+  "minta",
+  "nih",
+  "nyari",
+  "pengen",
+  "punya",
+  "referensi",
+  "rekomendasi",
+  "req",
+  "request",
+  "saya",
+  "sedang",
+  "seru",
+  "sih",
+  "tentang",
+  "tentu",
+  "tolong",
+  "topik",
+  "untuk",
+  "ya",
+  "yang"
+ ],
+ "syn": {
+  "jaringan": [
+   "network",
+   "networking",
+   "tcp",
+   "protokol",
+   "internet"
+  ],
+  "komputer": [
+   "computer"
+  ],
+  "ai": [
+   "kecerdasan",
+   "intelligence",
+   "artificial"
+  ],
+  "kecerdasan": [
+   "intelligence",
+   "artificial"
+  ],
+  "buatan": [
+   "artificial"
+  ],
+  "database": [
+   "basis",
+   "data"
+  ],
+  "keamanan": [
+   "security",
+   "siber"
+  ],
+  "security": [
+   "keamanan",
+   "siber"
+  ],
+  "riset": [
+   "penelitian",
+   "metode"
+  ],
+  "penelitian": [
+   "metode"
+  ],
+  "skripsi": [
+   "penelitian",
+   "metode"
+  ],
+  "ml": [
+   "pembelajaran",
+   "mesin",
+   "machine",
+   "learning"
+  ],
+  "pembelajaran": [
+   "learning",
+   "machine",
+   "mesin"
+  ],
+  "mesin": [
+   "machine",
+   "learning"
+  ],
+  "rpl": [
+   "rekayasa",
+   "perangkat",
+   "lunak"
+  ],
+  "kode": [
+   "code",
+   "clean",
+   "pemrograman"
+  ],
+  "ui": [
+   "interaksi",
+   "antarmuka"
+  ],
+  "os": [
+   "operating",
+   "operasi"
+  ],
+  "pemrograman": [
+   "programming",
+   "code",
+   "kode"
+  ],
+  "programming": [
+   "pemrograman"
+  ],
+  "algoritma": [
+   "algorithm",
+   "algorithms"
+  ],
+  "python": [
+   "pemrograman"
+  ],
+  "java": [
+   "pemrograman"
+  ],
+  "web": [
+   "website",
+   "javascript",
+   "aplikasi"
+  ],
+  "statistik": [
+   "statistika",
+   "statistics",
+   "probabilitas",
+   "probability"
+  ],
+  "statistika": [
+   "statistics",
+   "probabilitas"
+  ],
+  "matematika": [
+   "mathematics",
+   "calculus",
+   "kalkulus",
+   "aljabar",
+   "diskrit"
+  ],
+  "kalkulus": [
+   "calculus"
+  ],
+  "aljabar": [
+   "linear",
+   "algebra"
+  ],
+  "desain": [
+   "design",
+   "antarmuka",
+   "interaksi",
+   "usability"
+  ],
+  "basis": [
+   "database"
+  ],
+  "sql": [
+   "basis",
+   "database",
+   "relasional"
+  ],
+  "nlp": [
+   "bahasa",
+   "language",
+   "pengolahan",
+   "alami"
+  ],
+  "bisnis": [
+   "business",
+   "startup",
+   "manajemen",
+   "economics"
+  ],
+  "startup": [
+   "kewirausahaan",
+   "lean",
+   "business",
+   "entrepreneurship"
+  ],
+  "enkripsi": [
+   "kriptografi",
+   "cryptography"
+  ],
+  "kriptografi": [
+   "cryptography",
+   "enkripsi"
+  ],
+  "hacking": [
+   "keamanan",
+   "security",
+   "web"
+  ],
+  "proyek": [
+   "project",
+   "manajemen"
+  ],
+  "data": [
+   "mining",
+   "analisis"
+  ],
+  "deep": [
+   "learning",
+   "mendalam"
+  ],
+  "cnn": [
+   "konvolusi",
+   "visi"
+  ],
+  "mining": [
+   "penambangan"
+  ],
+  "sistem": [
+   "systems",
+   "informasi"
+  ],
+  "arsitektur": [
+   "architecture"
+  ],
+  "search": [
+   "retrieval",
+   "pencarian"
+  ],
+  "retrieval": [
+   "pencarian",
+   "search",
+   "temu"
+  ],
+  "rag": [
+   "retrieval",
+   "temu",
+   "kembali",
+   "informasi"
+  ],
+  "vision": [
+   "visi",
+   "citra"
+  ],
+  "tesis": [
+   "penelitian",
+   "metode"
+  ],
+  "ilmiah": [
+   "penelitian",
+   "penulisan"
+  ],
+  "fantasi": [
+   "fantasy",
+   "magic",
+   "sihir"
+  ],
+  "sihir": [
+   "magic",
+   "fantasy"
+  ],
+  "naga": [
+   "dragons",
+   "fantasy"
+  ],
+  "novel": [
+   "fiction",
+   "novels"
+  ],
+  "fiksi": [
+   "fiction"
+  ],
+  "klasik": [
+   "classics",
+   "classic",
+   "literature"
+  ],
+  "sastra": [
+   "literature",
+   "classics"
+  ],
+  "misteri": [
+   "mystery",
+   "crime",
+   "detective"
+  ],
+  "detektif": [
+   "detective",
+   "mystery",
+   "crime"
+  ],
+  "kriminal": [
+   "crime",
+   "mystery"
+  ],
+  "thriller": [
+   "suspense",
+   "crime"
+  ],
+  "romantis": [
+   "romance"
+  ],
+  "romansa": [
+   "romance"
+  ],
+  "cinta": [
+   "romance"
+  ],
+  "horor": [
+   "horror"
+  ],
+  "seram": [
+   "horror"
+  ],
+  "remaja": [
+   "young-adult",
+   "ya"
+  ],
+  "distopia": [
+   "dystopia"
+  ],
+  "fiksi ilmiah": [
+   "science-fiction"
+  ],
+  "scifi": [
+   "science-fiction",
+   "sci-fi"
+  ],
+  "sci-fi": [
+   "science-fiction"
+  ],
+  "sejarah": [
+   "history",
+   "historical"
+  ],
+  "biografi": [
+   "biography",
+   "memoir"
+  ],
+  "memoar": [
+   "memoir",
+   "biography"
+  ],
+  "perang": [
+   "war",
+   "history"
+  ],
+  "sains": [
+   "science"
+  ],
+  "ilmu": [
+   "science"
+  ],
+  "alam": [
+   "nature",
+   "science"
+  ],
+  "evolusi": [
+   "evolution",
+   "biology",
+   "science"
+  ],
+  "biologi": [
+   "biology",
+   "science"
+  ],
+  "fisika": [
+   "physics",
+   "science"
+  ],
+  "kosmos": [
+   "space",
+   "science"
+  ],
+  "antariksa": [
+   "space",
+   "science"
+  ],
+  "psikologi": [
+   "psychology"
+  ],
+  "kebiasaan": [
+   "habits",
+   "self-help"
+  ],
+  "motivasi": [
+   "self-help",
+   "motivation"
+  ],
+  "produktivitas": [
+   "self-help",
+   "productivity"
+  ],
+  "filsafat": [
+   "philosophy"
+  ],
+  "politik": [
+   "politics"
+  ],
+  "sosial": [
+   "sociology",
+   "politics"
+  ],
+  "agama": [
+   "religion",
+   "spirituality"
+  ],
+  "ekonomi": [
+   "economics",
+   "business"
+  ],
+  "kepemimpinan": [
+   "leadership",
+   "management"
+  ],
+  "humor": [
+   "comedy",
+   "humor"
+  ],
+  "anak": [
+   "childrens",
+   "children"
+  ],
+  "puisi": [
+   "poetry"
+  ],
+  "petualangan": [
+   "adventure"
+  ]
+ }
+}

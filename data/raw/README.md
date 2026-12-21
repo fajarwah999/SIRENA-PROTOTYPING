@@ -1,0 +1,1 @@
+Katalog: books.json (350 buku, 17 kategori) = books_core.json (66 buku inti) + 284 buku goodbooks-10k (Kaggle), dibuat oleh scripts/build_dataset.py. FAQ: faq.json. Sinonim: lexicon.json. Nomor panggil, rak, status pinjam, dan abstrak buku Kaggle bersifat fiktif/otomatis.

@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+.env
+node_modules/
+data/processed/requests.json
+
+# data runtime (akun, peminjaman, aktivitas, kunci token) - jangan di-commit
+data/processed/*.json
+data/processed/*.key
+data/processed/*.tmp
