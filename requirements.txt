@@ -1,6 +1,0 @@
-fastapi
-uvicorn
-pytest
-httpx
-pydantic
-python-multipart
