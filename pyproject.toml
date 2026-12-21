@@ -8,4 +8,4 @@ dependencies = [
 ]
 
 [tool.vercel]
-entrypoint = "apps.api.main:app"
+entrypoint = "app:app"
