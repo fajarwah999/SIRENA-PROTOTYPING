@@ -1,0 +1,22 @@
+{
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "fastapi"
+    },
+    "api": {
+      "root": "apps/api",
+      "framework": "fastapi"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": { "service": "api" }
+    },
+    {
+      "source": "/(.*)",
+      "destination": { "service": "app" }
+    }
+  ]
+}
